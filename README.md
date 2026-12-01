@@ -15,15 +15,63 @@ Ph.D. student in Integrated Technology @ Yonsei Univ. Advised by [Jeonggil Ko](h
 
 ## ✨ research interest
 
-<div style="display: flex; overflow-x: auto; gap: 12px; padding-bottom: 10px;">
+<div id="auto-scroll-gallery" style="display: flex; overflow-x: auto; gap: 12px; padding-bottom: 10px;">
   <img style="height: 300px; width: auto; flex-shrink: 0; object-fit: cover;" alt="demo_shorten_small" src="https://github.com/user-attachments/assets/4ce4a451-a6eb-4d53-a71e-c639a5209d7a" />
   <img style="height: 300px; width: auto; flex-shrink: 0; object-fit: cover;" alt="20260528_180449" src="https://github.com/user-attachments/assets/2d36bf46-a55b-4d27-a958-dc15d154e950" />
   <img style="height: 300px; width: auto; flex-shrink: 0; object-fit: cover;" alt="20250910_123836" src="https://github.com/user-attachments/assets/4b1400a0-29f9-43d8-b679-f4c2b6687012" />
   <img style="height: 300px; width: auto; flex-shrink: 0; object-fit: cover;" alt="IMG_1162" src="https://github.com/user-attachments/assets/c8e1b7bb-6536-42df-bc7c-14bee2a7c946" />
   <img style="height: 300px; width: auto; flex-shrink: 0; object-fit: cover;" alt="image" src="https://github.com/user-attachments/assets/76a7656e-67eb-4ab1-bb51-092501c19cd9" />
-<img style="height: 300px; width: auto; flex-shrink: 0; object-fit: cover;" src="https://github.com/user-attachments/assets/bf089d33-d2cf-46d0-8ceb-d6119b4f0edb" />
+  <img style="height: 300px; width: auto; flex-shrink: 0; object-fit: cover;" src="https://github.com/user-attachments/assets/bf089d33-d2cf-46d0-8ceb-d6119b4f0edb" />
   <img style="height: 300px; width: auto; flex-shrink: 0; object-fit: cover;" alt="20250927_164438" src="https://github.com/user-attachments/assets/b3508741-160d-44db-816c-0d0c8640c817" />
 </div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const gallery = document.getElementById("auto-scroll-gallery");
+    if (!gallery) return;
+
+    let isStopped = false;
+    let animationId = null;
+    const speed = 0.6; // 스크롤 속도 조절 (클수록 빠름, 0.5 ~ 1.5 추천)
+
+    // 사용자가 조작(터치, 마우스 휠, 드래그 등)하면 즉시 영구 정지
+    const stopAutoScroll = () => {
+      isStopped = true;
+      if (animationId) cancelAnimationFrame(animationId);
+    };
+
+    ["wheel", "touchstart", "mousedown", "pointerdown", "keydown"].forEach((evt) => {
+      gallery.addEventListener(evt, stopAutoScroll, { passive: true });
+    });
+
+    // 페이지 로딩 완료 후 3초(3000ms) 대기 후 시작
+    setTimeout(() => {
+      if (isStopped) return;
+
+      let exactScrollLeft = gallery.scrollLeft;
+
+      const step = () => {
+        if (isStopped) return;
+
+        const maxScroll = gallery.scrollWidth - gallery.clientWidth;
+
+        // 오른쪽 끝에 도달하면 정지
+        if (gallery.scrollLeft >= maxScroll - 1) {
+          isStopped = true;
+          return;
+        }
+
+        // 소수점 단위 누적 이동으로 저속에서도 끊김 없이 부드럽게 처리
+        exactScrollLeft += speed;
+        gallery.scrollLeft = exactScrollLeft;
+
+        animationId = requestAnimationFrame(step);
+      };
+
+      animationId = requestAnimationFrame(step);
+    }, 3000);
+  });
+</script>
 #Robotics #Mobile Computing.
 
 - Systemic approach for efficient & realtime AI inference on robotics & edges devices
