@@ -29,46 +29,68 @@ Ph.D. student in Integrated Technology @ Yonsei Univ. Advised by [Jeonggil Ko](h
   document.addEventListener("DOMContentLoaded", () => {
     const gallery = document.getElementById("auto-scroll-gallery");
     if (!gallery) return;
-
-    let isStopped = false;
-    let animationId = null;
-    const speed = 0.6; // 스크롤 속도 조절 (클수록 빠름, 0.5 ~ 1.5 추천)
-
-    // 사용자가 조작(터치, 마우스 휠, 드래그 등)하면 즉시 영구 정지
-    const stopAutoScroll = () => {
-      isStopped = true;
-      if (animationId) cancelAnimationFrame(animationId);
+    let isPaused = false;
+    let isFinished = false;
+    let isPointerDown = false;
+    let resumeTimer = null;
+    let exactScrollLeft = 0;
+    const speed = 0.6;
+    const pauseScroll = () => {
+      if (isFinished) return;
+      isPaused = true;
+      clearTimeout(resumeTimer);
     };
-
-    ["wheel", "touchstart", "mousedown", "pointerdown", "keydown"].forEach((evt) => {
-      gallery.addEventListener(evt, stopAutoScroll, { passive: true });
-    });
-
-    // 페이지 로딩 완료 후 3초(3000ms) 대기 후 시작
+    const scheduleResume = (delay = 400) => {
+      if (isFinished || isPointerDown) return;
+      clearTimeout(resumeTimer);
+      resumeTimer = setTimeout(() => {
+        if (isFinished || isPointerDown) return;
+        exactScrollLeft = gallery.scrollLeft;
+        isPaused = false;
+      }, delay);
+    };
+    gallery.addEventListener("pointerdown", () => {
+      isPointerDown = true;
+      pauseScroll();
+    }, { passive: true });
+    window.addEventListener("pointerup", () => {
+      if (!isPointerDown) return;
+      isPointerDown = false;
+      scheduleResume(400);
+    }, { passive: true });
+    window.addEventListener("pointercancel", () => {
+      if (!isPointerDown) return;
+      isPointerDown = false;
+      scheduleResume(400);
+    }, { passive: true });
+    gallery.addEventListener("wheel", () => {
+      pauseScroll();
+      scheduleResume(400);
+    }, { passive: true });
+    gallery.addEventListener("touchstart", () => {
+      isPointerDown = true;
+      pauseScroll();
+    }, { passive: true });
+    gallery.addEventListener("touchend", () => {
+      isPointerDown = false;
+      scheduleResume(400);
+    }, { passive: true });
     setTimeout(() => {
-      if (isStopped) return;
-
-      let exactScrollLeft = gallery.scrollLeft;
-
+      exactScrollLeft = gallery.scrollLeft;
       const step = () => {
-        if (isStopped) return;
-
+        if (isFinished) return;
         const maxScroll = gallery.scrollWidth - gallery.clientWidth;
-
-        // 오른쪽 끝에 도달하면 정지
-        if (gallery.scrollLeft >= maxScroll - 1) {
-          isStopped = true;
+        if (maxScroll > 0 && gallery.scrollLeft >= maxScroll - 1) {
+          isFinished = true;
           return;
         }
-
-        // 소수점 단위 누적 이동으로 저속에서도 끊김 없이 부드럽게 처리
-        exactScrollLeft += speed;
-        gallery.scrollLeft = exactScrollLeft;
-
-        animationId = requestAnimationFrame(step);
+        if (!isPaused) {
+          exactScrollLeft += speed;
+          gallery.scrollLeft = exactScrollLeft;
+        }
+        requestAnimationFrame(step);
       };
-
-      animationId = requestAnimationFrame(step);
+      requestAnimationFrame(step);
     }, 3000);
   });
 </script>
