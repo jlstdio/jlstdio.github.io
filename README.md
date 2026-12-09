@@ -155,11 +155,11 @@ Recent posts
 ## Published
 - [Journal Paper] IMWUT/Ubicomp 26 [JARVIS for HVAC: LLM-based Question-Answer Framework for Sensor-driven HVAC System Interaction](https://dl.acm.org/doi/epdf/10.1145/3810210)
   - Sungmin Lee, Joonhee Lee, Minju Kang, Seungyong Lee, Dongju Kim, Jingi Hong, Jun Shin, Pei Zhang, JeongGil Ko
-- [Short Conference Paper] ZABAPAD workshop @ WWW 26 [Now or Never: Continuous Surveillance AIoT System for Ephemeral Events in Intermittent Sensor Networks](https://dl.acm.org/doi/10.1145/3774905.3794709)
+- [Workshop Paper] ZABAPAD workshop @ WWW 26 [Now or Never: Continuous Surveillance AIoT System for Ephemeral Events in Intermittent Sensor Networks](https://dl.acm.org/doi/10.1145/3774905.3794709)
   - Joonhee Lee, Kichang Lee, JeongGil Ko
-- [Short Conference Paper] ZABAPAD workshop @ WWW 26 [Statistical Analysis of 12V Power Load Uncertainty Using Conditional Probability for SDV](https://dl.acm.org/doi/10.1145/3774905.3794703)
+- [Workshop Paper] ZABAPAD workshop @ WWW 26 [Statistical Analysis of 12V Power Load Uncertainty Using Conditional Probability for SDV](https://dl.acm.org/doi/10.1145/3774905.3794703)
   - Gyeongmin Han, Sungmin Lee, JoonHee Lee, Kichang Lee, JeongGil Ko
-- [Conference Poster] UIST 25 [Enabling Ubiquitous High-Fidelity Cardiac Auscultation via Integration of Smartphone and 3D Printing Technologies](https://programs.sigchi.org/uist/2025/program/content/209334)
+- [Poster] UIST 25 [Enabling Ubiquitous High-Fidelity Cardiac Auscultation via Integration of Smartphone and 3D Printing Technologies](https://programs.sigchi.org/uist/2025/program/content/209334)
   - Eunhwa Lee, Joonhee Lee, Siyun Lee, Junhyub Lee, Si-Hyuck Kang, and Hyosu Kim
  
 ## Preprints
