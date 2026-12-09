@@ -190,6 +190,9 @@ Recent posts
 - 2024 1st place [KU-Cambridge Campus Sharing Economy MAKEathon](https://slp.korea.ac.kr/slp/makeathon/Who.do)
 - 2021 2nd place [Sejong CCEI Make-A-Thon](https://ccei.creativekorea.or.kr/sejong/custom/notice_view.do?no=20976&rnum=1107&kind=undefined&sPtime=undefined)
 
+# 📄 Patent
+- "An automatic cleaning table device and an Automatic cleaning table system comprising the same", KR-10-2025-0004780
+
 # Presentation / Talk
 - Speaker @ GDSC Hongik 8th Dev Seminar : "All about Side Project" [watch](https://www.youtube.com/watch?v=KBEyha-x79Q)
 - Speaker @ GDSC Ehwa : "Figma for SW development and cooperation"
