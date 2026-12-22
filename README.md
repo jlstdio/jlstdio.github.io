@@ -100,7 +100,8 @@ Ph.D. student in Integrated Technology @ Yonsei Univ. Advised by [Jeonggil Ko](h
 - Multimodal perception for richer situational awareness and robust decision-making
 
 ## 🐧 Curriculum Vitae
-[CV - Jun 2026](https://github.com/user-attachments/files/29422315/CV.-.Jun.2026.pdf)
+[CV - Sep 2026.pdf](https://github.com/user-attachments/files/36729173/CV.-.Sep.2026.pdf)
+
 
 ### Current Affliation
 <img style="height: 100px; width: auto; flex-shrink: 0; object-fit: cover;" alt="기본형_심볼-02" src="https://github.com/user-attachments/assets/0d6be330-872f-40df-97ad-121378437673" />
