@@ -1,5 +1,83 @@
-<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; flex-wrap: wrap;">
-  <div style="flex: 1; min-width: 260px;" markdown="1">
+<style>
+  /* 전체 컨테이너: 좌측(Bio+프로필) / 우측(Affiliation 10%) */
+  .hero-wrapper {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+    width: 100%;
+  }
+
+  /* 좌측 영역 (전체의 ~90% 차지) */
+  .hero-main {
+    flex: 1;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  .hero-bio {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .hero-photo {
+    flex-shrink: 0;
+  }
+
+  .hero-photo img {
+    width: 200px;
+    border-radius: 12px;
+    display: block;
+  }
+
+  /* 우측 Affiliation 영역: 항상 오른쪽에 10% 너비로 세로 배치 */
+  .hero-affiliation {
+    flex: 0 0 10%;
+    min-width: 56px; /* 모바일에서 로고가 너무 작아지는 것을 방지 */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    border-left: 1px solid #d0d7de;
+    padding-left: 12px;
+  }
+
+  .hero-affiliation img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+  }
+
+  .aff-divider {
+    width: 70%;
+    height: 1px;
+    background-color: #d0d7de;
+  }
+
+  /* 모바일 환경: 프로필 사진이 위로, Bio가 아래로 */
+  @media (max-width: 768px) {
+    .hero-wrapper {
+      gap: 12px;
+    }
+
+    .hero-main {
+      flex-direction: column-reverse;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .hero-photo img {
+      width: 140px;
+    }
+  }
+</style>
+
+<div class="hero-wrapper">
+  <div class="hero-main">
+    <div class="hero-bio" markdown="1">
 
 Focusing on deeply understanding sensor data from the physical world and leveraging that insight to make systems run as efficiently as possible.
 
@@ -7,9 +85,16 @@ Ph.D. Candidate in Integrated Technology @ Yonsei Univ. Advised by [Jeonggil Ko]
 
 [![Gmail Badge](https://img.shields.io/badge/-Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white&link=mailto:joonlee.jlstdio@gmail.com)](mailto:joonlee.jlstdio@gmail.com) : joonlee.jlstdio@gmail.com
 
+    </div>
+    <div class="hero-photo">
+      <img alt="20260910_122936" src="https://github.com/user-attachments/assets/c4bfbe98-9046-419a-93ab-b1e65dceec6b" />
+    </div>
   </div>
-  <div style="flex-shrink: 0;">
-    <img width="200" alt="20260910_122936" src="https://github.com/user-attachments/assets/c4bfbe98-9046-419a-93ab-b1e65dceec6b" style="border-radius: 12px;" />
+
+  <div class="hero-affiliation">
+    <img alt="기본형_심볼-02" src="https://github.com/user-attachments/assets/0d6be330-872f-40df-97ad-121378437673" />
+    <div class="aff-divider"></div>
+    <img alt="Michigan-Engineering Vertical-REV-BLUE-RGB" src="https://github.com/user-attachments/assets/8538fd8c-e6d9-4864-8db0-3859b4fac5d9" />
   </div>
 </div>
 
@@ -101,12 +186,6 @@ Ph.D. Candidate in Integrated Technology @ Yonsei Univ. Advised by [Jeonggil Ko]
 
 ## 🐧 Curriculum Vitae
 [CV - Sep 2026.pdf](https://github.com/user-attachments/files/36729173/CV.-.Sep.2026.pdf)
-
-
-### Current Affliation
-<img style="height: 100px; width: auto; flex-shrink: 0; object-fit: cover;" alt="기본형_심볼-02" src="https://github.com/user-attachments/assets/0d6be330-872f-40df-97ad-121378437673" />
-<img style="height: 100px; width: auto; flex-shrink: 0; object-fit: cover;" alt="Michigan-Engineering Vertical-REV-BLUE-RGB" src="https://github.com/user-attachments/assets/8538fd8c-e6d9-4864-8db0-3859b4fac5d9" />
-
 
 ## ✍🏻 Writings
 [Opinions on Various Things and Concepts (KR written, Translatable)](https://brunch.co.kr/@jlstdio)
