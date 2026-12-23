@@ -209,7 +209,7 @@ Recent posts
 # 🔬 Experience
 - [EISlab@Yonsei Univ](https://www.eis-lab.org/research) Feb. 2024 ~ Present
   - Ph.D. Student | Mar. 2025 ~ Present
-  - Undergraduate Intern Feb. 2024 ~ Feb. 2025
+  - Undergraduate Intern | Feb. 2024 ~ Feb. 2025
     
 - [University of Michigan, Ann Arbor](https://umich.edu/) Jun. 2026 ~ Dec. 2026
   - Visiting Scholar | Jun. 2026 ~ Dec. 2026
