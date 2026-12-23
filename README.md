@@ -208,25 +208,17 @@ Recent posts
 
 # 🔬 Experience
 - [EISlab@Yonsei Univ](https://www.eis-lab.org/research) Feb. 2024 ~ Present
-  - Ph.D. Student Mar. 2025 ~ Present
+  - Ph.D. Student | Mar. 2025 ~ Present
   - Undergraduate Intern Feb. 2024 ~ Feb. 2025
-  - Efficient inference on Robot or AI Agent
-  - Multi-Sensor modality understanding
     
 - [University of Michigan, Ann Arbor](https://umich.edu/) Jun. 2026 ~ Dec. 2026
-  - Visiting Scholar Jun. 2026 ~ Dec. 2026
-  - Study on Multi-Sensor modality understanding
+  - Visiting Scholar | Jun. 2026 ~ Dec. 2026
     
 - [HCSlab@CAU](https://sites.google.com/view/hcslab-cau/home?authuser=0) Dec. 2022 ~ Feb. 2025
-  - Undergraduate Intern Dec. 2022 ~ Feb. 2025
-  - SCG detection using RF & RFID radar | [RFID](https://github.com/JoonLee-K/SDR_UHF_RFID_reader)
-  - Developing a 3D-Printed Smartphone-Based Heart Sound Auscultation System for Affordable and User-Friendly Home Use
+  - Undergraduate Intern | Dec. 2022 ~ Feb. 2025
 
-- [VAST](https://github.com/ARA-developer/ARA) Jan. 2020 ~ Aug. 2023 - [website](https://araconnect.site)
-  - Founder & Mobile lead
-  - [ARA](https://tosssync.web.app/) Service
-    - Mobile(iOS | Android) Native Development
-    - Project to make service that enables data transfer without OS barrier [Organization](https://www.instagram.com/vast.dev/)
+- [VAST](https://github.com/ARA-developer/ARA) Jan. 2020 ~ Aug. 2023 - [website](https://aradatabase-ba6d4.web.app/)
+  - Founder & Mobile lead | Jan. 2020 ~ Aug. 2023
 
 # 📄 Publications
 ## Under Review
