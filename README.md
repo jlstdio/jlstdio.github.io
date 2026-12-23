@@ -81,7 +81,7 @@
   <div class="hero-main">
     <div class="hero-bio">
       <p>Focusing on deeply understanding sensor data from the physical world and leveraging that insight to make systems run as efficiently as possible.</p>
-      <p>Ph.D. Candidate in Integrated Technology @ Yonsei Univ. Advised by <a href="https://sites.google.com/site/jeonggilko">Jeonggil Ko</a></p>
+      <p>Ph.D. Student in Integrated Technology @ Yonsei Univ. Advised by <a href="https://sites.google.com/site/jeonggilko">Jeonggil Ko</a></p>
       <p>
         <a href="mailto:joonlee.jlstdio@gmail.com">
           <img alt="Gmail Badge" src="https://img.shields.io/badge/-Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white" style="vertical-align: middle;" />
