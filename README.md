@@ -1,14 +1,13 @@
 <style>
-  /* 전체 컨테이너: 좌측(Bio+프로필) / 우측(Affiliation 10%) */
   .hero-wrapper {
     display: flex;
     align-items: flex-start;
     justify-content: space-between;
     gap: 24px;
     width: 100%;
+    margin-bottom: 24px;
   }
 
-  /* 좌측 영역 (전체의 ~90% 차지) */
   .hero-main {
     flex: 1;
     display: flex;
@@ -22,6 +21,11 @@
     min-width: 0;
   }
 
+  .hero-bio p {
+    margin-top: 0;
+    margin-bottom: 12px;
+  }
+
   .hero-photo {
     flex-shrink: 0;
   }
@@ -32,10 +36,9 @@
     display: block;
   }
 
-  /* 우측 Affiliation 영역: 항상 오른쪽에 10% 너비로 세로 배치 */
   .hero-affiliation {
     flex: 0 0 10%;
-    min-width: 56px; /* 모바일에서 로고가 너무 작아지는 것을 방지 */
+    min-width: 56px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -57,7 +60,6 @@
     background-color: #d0d7de;
   }
 
-  /* 모바일 환경: 프로필 사진이 위로, Bio가 아래로 */
   @media (max-width: 768px) {
     .hero-wrapper {
       gap: 12px;
@@ -77,14 +79,14 @@
 
 <div class="hero-wrapper">
   <div class="hero-main">
-    <div class="hero-bio" markdown="1">
-
-Focusing on deeply understanding sensor data from the physical world and leveraging that insight to make systems run as efficiently as possible.
-
-Ph.D. Candidate in Integrated Technology @ Yonsei Univ. Advised by [Jeonggil Ko](https://sites.google.com/site/jeonggilko)
-
-[![Gmail Badge](https://img.shields.io/badge/-Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white&link=mailto:joonlee.jlstdio@gmail.com)](mailto:joonlee.jlstdio@gmail.com) : joonlee.jlstdio@gmail.com
-
+    <div class="hero-bio">
+      <p>Focusing on deeply understanding sensor data from the physical world and leveraging that insight to make systems run as efficiently as possible.</p>
+      <p>Ph.D. Candidate in Integrated Technology @ Yonsei Univ. Advised by <a href="https://sites.google.com/site/jeonggilko">Jeonggil Ko</a></p>
+      <p>
+        <a href="mailto:joonlee.jlstdio@gmail.com">
+          <img alt="Gmail Badge" src="https://img.shields.io/badge/-Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white" style="vertical-align: middle;" />
+        </a> : joonlee.jlstdio@gmail.com
+      </p>
     </div>
     <div class="hero-photo">
       <img alt="20260910_122936" src="https://github.com/user-attachments/assets/c4bfbe98-9046-419a-93ab-b1e65dceec6b" />
@@ -179,7 +181,8 @@ Ph.D. Candidate in Integrated Technology @ Yonsei Univ. Advised by [Jeonggil Ko]
     }, 3000);
   });
 </script>
-#Robotics #Mobile Computing.
+
+`#Robotics` `#Mobile Computing`
 
 - Systemic approach for efficient & realtime AI inference on robotics & edges devices
 - Multimodal perception for richer situational awareness and robust decision-making
