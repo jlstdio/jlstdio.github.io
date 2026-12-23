@@ -96,8 +96,8 @@
   <div class="hero-affiliation">
     <img alt="기본형_심볼-02" src="https://github.com/user-attachments/assets/0d6be330-872f-40df-97ad-121378437673" />
     <div class="aff-divider"></div>
-    <img alt="hongik_emblem_navy" src="https://github.com/user-attachments/assets/5b056eb1-7576-494f-8705-0439c232ced1" />
     <img alt="Michigan-Engineering Vertical-REV-BLUE-RGB" src="https://github.com/user-attachments/assets/8538fd8c-e6d9-4864-8db0-3859b4fac5d9" />
+    <img alt="hongik_emblem_navy" src="https://github.com/user-attachments/assets/5b056eb1-7576-494f-8705-0439c232ced1" />
   </div>
 </div>
 
@@ -207,16 +207,16 @@ Recent posts
 - Ph.D. Integrated Technology in [Yonsei Univ](https://sit.yonsei.ac.kr/sit/index.do) Mar. 2025 ~
 
 # 🔬 Experience
-- [University of Michigan, Ann Arbor](https://umich.edu/) Jun. 2026 ~ Dec. 2026
-  - Visiting Scholar Jun. 2026 ~ Dec. 2026
-  - Study on Multi-Sensor modality understanding
 - [EISlab@Yonsei Univ](https://www.eis-lab.org/research) Feb. 2024 ~ Present
   - Ph.D. Student Mar. 2025 ~ Present
   - Undergraduate Intern Feb. 2024 ~ Feb. 2025
-  - efficient LLM inference & Agentic AI
-    - A Dual-Process Architecture for Real-Time VLM-Based System
-  - Federated Learning
-      - Efficient FL
+  - Efficient inference on Robot or AI Agent
+  - Multi-Sensor modality understanding
+    
+- [University of Michigan, Ann Arbor](https://umich.edu/) Jun. 2026 ~ Dec. 2026
+  - Visiting Scholar Jun. 2026 ~ Dec. 2026
+  - Study on Multi-Sensor modality understanding
+    
 - [HCSlab@CAU](https://sites.google.com/view/hcslab-cau/home?authuser=0) Dec. 2022 ~ Feb. 2025
   - Undergraduate Intern Dec. 2022 ~ Feb. 2025
   - SCG detection using RF & RFID radar | [RFID](https://github.com/JoonLee-K/SDR_UHF_RFID_reader)
