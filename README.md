@@ -96,6 +96,7 @@
   <div class="hero-affiliation">
     <img alt="기본형_심볼-02" src="https://github.com/user-attachments/assets/0d6be330-872f-40df-97ad-121378437673" />
     <div class="aff-divider"></div>
+    <img alt="hongik_emblem_navy" src="https://github.com/user-attachments/assets/5b056eb1-7576-494f-8705-0439c232ced1" />
     <img alt="Michigan-Engineering Vertical-REV-BLUE-RGB" src="https://github.com/user-attachments/assets/8538fd8c-e6d9-4864-8db0-3859b4fac5d9" />
   </div>
 </div>
