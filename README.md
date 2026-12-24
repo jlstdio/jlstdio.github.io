@@ -189,7 +189,8 @@
 - Multimodal perception for richer situational awareness and robust decision-making
 
 ## 🐧 Curriculum Vitae
-[CV - Sep 2026.pdf](https://github.com/user-attachments/files/36729173/CV.-.Sep.2026.pdf)
+[CV - Dec 2026.pdf](https://github.com/user-attachments/files/36787817/CV.-.Dec.2026.pdf)
+
 
 ## ✍🏻 Writings
 [Opinions on Various Things and Concepts (KR written, Translatable)](https://brunch.co.kr/@jlstdio)
