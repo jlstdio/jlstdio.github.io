@@ -195,12 +195,90 @@
 ## ✍🏻 Writings
 [Opinions on Various Things and Concepts (KR written, Translatable)](https://brunch.co.kr/@jlstdio)
 
-Recent posts
-- [새로운 교육의 페러다임: 사회적 실패에 대한 관용의 시스템, 그로인한 사회적 비용의 절감](https://brunch.co.kr/@jlstdio/19)
-- [좋은 창의력이란: 근본적 원리를 바탕으로 반복적인 고뇌를 통한 좋은 창의력의 발현](https://brunch.co.kr/@jlstdio/17)
-- [AGI를 만들기 위해선 사랑이 필요한 것이 아닐까?: 기술적 관점에서 '자아'있는 AI의 구현법과 기술의 타당성](https://brunch.co.kr/@jlstdio/14)
-- [개인의 신념과 국가(개인) 발전의 상관관계에 대하여: 신념이 없는 것은 국가적 손실이며, 개인에게 있어서도 손실이다.](https://brunch.co.kr/@jlstdio/12)
-- [호문쿨루스 LM: LLM보다 SLM이 되어야 한다, 그리고 이 기술에는 육체가 필요하다](https://brunch.co.kr/@jlstdio/9)
+<style>
+  .posts-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 12px 0 8px 0;
+  }
+
+  .lang-toggle {
+    display: inline-flex;
+    border: 1px solid #d0d7de;
+    border-radius: 6px;
+    overflow: hidden;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1;
+  }
+
+  .lang-toggle button {
+    border: none;
+    background: transparent;
+    padding: 4px 8px;
+    cursor: pointer;
+    color: #57606a;
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+
+  .lang-toggle button.active {
+    background-color: #24292f;
+    color: #ffffff;
+  }
+
+  .lang-toggle button:hover:not(.active) {
+    background-color: #f3f4f6;
+  }
+
+  .posts-list[hidden] {
+    display: none;
+  }
+</style>
+
+<div class="posts-header">
+  <span>Recent posts</span>
+  <div class="lang-toggle" role="group" aria-label="Language toggle">
+    <button type="button" class="active" data-lang="en">EN</button>
+    <button type="button" data-lang="kr">KR</button>
+  </div>
+</div>
+
+<ul class="posts-list" id="posts-en">
+  <li><a href="https://brunch.co.kr/@jlstdio/22">The Explosion of AI Knowledge and Humanity's Role: Human Limits in Knowledge Production and Our Responsibility in Using AI</a></li>
+  <li><a href="https://brunch.co.kr/@jlstdio/19">A New Paradigm for Education: A System of Tolerance for Social Failure and Reducing Its Social Cost</a></li>
+  <li><a href="https://brunch.co.kr/@jlstdio/17">What Is Good Creativity?: Manifesting True Creativity Through Iterative Deliberation Grounded in First Principles</a></li>
+  <li><a href="https://brunch.co.kr/@jlstdio/14">Does Building AGI Require Love?: A Technical Look at Implementing Self-Aware AI and Its Feasibility</a></li>
+  <li><a href="https://brunch.co.kr/@jlstdio/12">On the Correlation Between Personal Conviction and National (and Individual) Progress: The Cost of Lacking Conviction</a></li>
+  <li><a href="https://brunch.co.kr/@jlstdio/9">Homunculus LM: Why It Should Be SLMs Over LLMs, and Why This Technology Needs a Body</a></li>
+</ul>
+
+<ul class="posts-list" id="posts-kr" hidden>
+  <li><a href="https://brunch.co.kr/@jlstdio/22">AI의 지식 폭증, 그리고 인간의 몫: 지식생산에 있어 인간의 한계, AI를 사용하는 인간의 의무</a></li>
+  <li><a href="https://brunch.co.kr/@jlstdio/19">새로운 교육의 페러다임: 사회적 실패에 대한 관용의 시스템, 그로인한 사회적 비용의 절감</a></li>
+  <li><a href="https://brunch.co.kr/@jlstdio/17">좋은 창의력이란: 근본적 원리를 바탕으로 반복적인 고뇌를 통한 좋은 창의력의 발현</a></li>
+  <li><a href="https://brunch.co.kr/@jlstdio/14">AGI를 만들기 위해선 사랑이 필요한 것이 아닐까?: 기술적 관점에서 '자아'있는 AI의 구현법과 기술의 타당성</a></li>
+  <li><a href="https://brunch.co.kr/@jlstdio/12">개인의 신념과 국가(개인) 발전의 상관관계에 대하여: 신념이 없는 것은 국가적 손실이며, 개인에게 있어서도 손실이다.</a></li>
+  <li><a href="https://brunch.co.kr/@jlstdio/9">호문쿨루스 LM: LLM보다 SLM이 되어야 한다, 그리고 이 기술에는 육체가 필요하다</a></li>
+</ul>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const buttons = document.querySelectorAll(".lang-toggle button");
+    const enList = document.getElementById("posts-en");
+    const krList = document.getElementById("posts-kr");
+    if (!buttons.length || !enList || !krList) return;
+
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const lang = btn.dataset.lang;
+        buttons.forEach((b) => b.classList.toggle("active", b === btn));
+        enList.hidden = lang !== "en";
+        krList.hidden = lang !== "kr";
+      });
+    });
+  });
+</script>
 
 # 📚 Education
 - Advanced class student in [KNU Computer Engineering Education Institute for Gifted](https://gifted.knu.ac.kr/) Dec. 2014 ~ Dec. 2015
