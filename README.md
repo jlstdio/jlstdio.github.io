@@ -205,15 +205,15 @@ Recent posts
 # 📚 Education
 - Advanced class student in [KNU Computer Engineering Education Institute for Gifted](https://gifted.knu.ac.kr/) Dec. 2014 ~ Dec. 2015
 - B.S. Computer Engineering in [Hongik Univ](https://wwwce.hongik.ac.kr/dept/index.html) Mar. 2021 ~ Feb. 2025
-- Ph.D. Integrated Technology in [Yonsei Univ](https://sit.yonsei.ac.kr/sit/index.do) Mar. 2025 ~
+- Ph.D. Integrated Technology in [Yonsei Univ](https://sit.yonsei.ac.kr/sit/index.do) Mar. 2025 ~ Present
 
 # 🔬 Experience
 - [EISlab@Yonsei Univ](https://www.eis-lab.org/research) Feb. 2024 ~ Present
-  - Ph.D. Student | Mar. 2025 ~ Present
+  - Graduate Student Researcher | Mar. 2025 ~ Present
   - Undergraduate Intern | Feb. 2024 ~ Feb. 2025
     
 - [University of Michigan, Ann Arbor](https://umich.edu/) Jun. 2026 ~ Dec. 2026
-  - Visiting Scholar | Jun. 2026 ~ Dec. 2026
+  - Visiting Researcher | Jun. 2026 ~ Dec. 2026
     
 - [HCSlab@CAU](https://sites.google.com/view/hcslab-cau/home?authuser=0) Dec. 2022 ~ Feb. 2025
   - Undergraduate Intern | Dec. 2022 ~ Feb. 2025
