@@ -288,13 +288,13 @@
 # 🔬 Experience
 - [EISlab@Yonsei Univ](https://www.eis-lab.org/research) Feb. 2024 ~ Present
   - Graduate Student Researcher | Mar. 2025 ~ Present
-  - Undergraduate Intern | Feb. 2024 ~ Feb. 2025
+  - Undergraduate Student Researcher | Feb. 2024 ~ Feb. 2025
     
 - [University of Michigan, Ann Arbor](https://umich.edu/) Jun. 2026 ~ Dec. 2026
   - Visiting Researcher | Jun. 2026 ~ Dec. 2026
     
 - [HCSlab@CAU](https://sites.google.com/view/hcslab-cau/home?authuser=0) Dec. 2022 ~ Feb. 2025
-  - Undergraduate Intern | Dec. 2022 ~ Feb. 2025
+  - Undergraduate Student Researcher | Dec. 2022 ~ Feb. 2025
 
 - [VAST](https://github.com/ARA-developer/ARA) Jan. 2020 ~ Aug. 2023 - [website](https://aradatabase-ba6d4.web.app/)
   - Founder & Mobile lead | Jan. 2020 ~ Aug. 2023
