@@ -324,7 +324,8 @@
   - Joonhee Lee, Hyunseung Shin, JeongGil Ko
 
 # 🧑‍💼 Academic / Professional Service
-- <img src="https://github.com/user-attachments/assets/f07ab23c-0dbe-446c-9f28-e5234f706c7f" height="25" style="vertical-align: middle; margin-right: 6px;" /> Peer Reviewer, TIOT @ ACM (Association for Computing Machinery) Jun. 2026 ~ Present
+- <img src="https://github.com/user-attachments/assets/f07ab23c-0dbe-446c-9f28-e5234f706c7f" height="25" style="vertical-align: middle; margin-right: 6px;" /> Reviewer, TIOT @ ACM (Association for Computing Machinery) Jun. 2026 ~ Present
+- <img src="https://github.com/user-attachments/assets/13fb1b53-e0ce-413a-b2e6-f4b1b5656d3c" height="25" style="vertical-align: middle; margin-right: 6px;" /> Reviewer, ICTExpress @ KICS (Korean Institute of Communications and Information Sciences) Dec. 2026
 - <img src="https://github.com/user-attachments/assets/510c2d2f-e1e4-4cf0-92e2-fb456213e09e" height="25" style="vertical-align: middle; margin-right: 6px;" /> Reviewer, ICRA 2026 SCR Workshop @ IEEE RAS (Robotics and Automation Society) Apr. 2026
   
 # 🎙️ Activities
